@@ -1,0 +1,9 @@
+   (+) 3V Coin Cell
+        |
+       [R]   <-- Optional current-limiting resistor (e.g., 100–220 Ω)
+        |
+       _|_  (Anode / longer leg)
+       \ /
+       ---  LED
+        |
+       (-) 3V Coin Cell
